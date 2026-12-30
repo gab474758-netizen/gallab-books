@@ -158,6 +158,12 @@ footer b{color:var(--gold);font-family:"Amiri",serif;font-size:17px}
   .about{padding:50px 18px}
   .cats{padding:44px 18px 56px}
 }
+
+.audlead{max-width:1240px;margin:-14px auto 30px;font-size:14px;color:#5d655c;line-height:1.85}
+.audiogrid{grid-template-columns:repeat(2,minmax(0,1fr));max-width:780px;gap:34px}
+.bk .aud{width:100%;margin:0 0 14px;height:40px;border-radius:4px}
+.bk .aud::-webkit-media-controls-panel{background:#efe7d7}
+@media(max-width:700px){.audiogrid{grid-template-columns:1fr;gap:28px;max-width:340px}.audlead{font-size:13px}}
 </style>
 </head>
 <body>
@@ -277,16 +283,26 @@ footer b{color:var(--gold);font-family:"Amiri",serif;font-size:17px}
 </section>
 
 <section class="books" id="audio" style="padding-top:0">
-  <div class="head"><h2>المكتبة الصوتية</h2></div>
-  <div class="grid" style="grid-template-columns:minmax(200px,240px);justify-content:center">
+  <div class="head"><h2>كتب صوتية</h2></div>
+  <p class="audlead">الكتاب كامل في ملف واحد متصل، بلا اختصار ولا تقطيع. اسمع من هنا، أو حمّله مباشرة.</p>
+  <div class="grid audiogrid">
 
     <article class="bk">
-      <div class="cover"><a href="audio/jawab-sahih/"><img src="audio/jawab-sahih/cover.jpg" alt="غلاف كتاب الجواب الصحيح لمن بدل دين المسيح" loading="lazy"></a></div>
+      <div class="cover"><img src="audio/fawaid/cover.jpg" alt="غلاف كتاب الفوائد لابن قيم الجوزية" loading="lazy"></div>
+      <h3>الفوائد</h3>
+      <p class="sub">لابن قيم الجوزية</p>
+      <p class="meta">٩ ساعات و٣١ دقيقة · ملف واحد متصل · ١٣١ ميجا</p>
+      <audio class="aud" controls preload="metadata" src="https://github.com/gab474758-netizen/gallab-books/releases/download/audio-v1/alfawaid-complete.mp3"></audio>
+      <div class="acts"><a class="dl" href="https://github.com/gab474758-netizen/gallab-books/releases/download/audio-v1/alfawaid-complete.mp3" download="الفوائد — ابن قيم الجوزية.mp3">حمّل الكتاب كامل</a></div>
+    </article>
+
+    <article class="bk">
+      <div class="cover"><img src="audio/jawab-sahih/cover.jpg" alt="غلاف كتاب الجواب الصحيح لمن بدل دين المسيح" loading="lazy"></div>
       <h3>الجواب الصحيح لمن بدل دين المسيح</h3>
-      <p class="sub">للإمام ابن تيمية (ت ٧٢٨هـ)</p>
-      <p class="blurb">كتاب في الرد العلمي على النصرانية، يبدأ بأصول النزاع ويبني عليها حجة حجة. يُقرأ كاملًا على حلقات، من غير اختصار.</p>
-      <p class="meta">٨ حلقات متاحة الآن · الجزء الأول كامل</p>
-      <div class="acts"><a href="audio/">المكتبة الصوتية</a><a class="dl" href="audio/jawab-sahih/">الحلقات</a></div>
+      <p class="sub">لابن تيمية · الجزء الأول</p>
+      <p class="meta">٨ ساعات و٣٠ دقيقة · ملف واحد متصل · ١٧٥ ميجا</p>
+      <audio class="aud" controls preload="metadata" src="https://github.com/gab474758-netizen/gallab-books/releases/download/audio-v1/aljawab-alsahih-j1-complete.mp3"></audio>
+      <div class="acts"><a class="dl" href="https://github.com/gab474758-netizen/gallab-books/releases/download/audio-v1/aljawab-alsahih-j1-complete.mp3" download="الجواب الصحيح لمن بدل دين المسيح — الجزء الأول.mp3">حمّل الكتاب كامل</a></div>
     </article>
 
   </div>
